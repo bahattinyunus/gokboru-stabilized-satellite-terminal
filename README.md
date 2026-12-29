@@ -11,9 +11,6 @@
 
 # 🐺 GÖKBÖRÜ MOBİL SİSTEMLER
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ##<p align="center">
   <img src="assets/logo.png" width="250" alt="GÖKBÖRÜ SOTM Logo">
 </p>
